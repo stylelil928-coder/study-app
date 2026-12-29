@@ -1,4 +1,4 @@
-﻿import type { metadataRoute } from 'next' 
+﻿import  type { metadataRoute } from 'next' 
 export default function manifest(): metadataRoute.Manifest {
     return {
         name: "Studyhub",
@@ -7,8 +7,7 @@ export default function manifest(): metadataRoute.Manifest {
         start_url: '/',
         display: 'standalone',
         background_color: "#ffffff',
-        theme_color: '4f46e5',
-        icons: [
+        theme_color: '4f46e5',         icons: [
             {
                 src: '/'icon-192x192.png',
                 sizes: '192x192',

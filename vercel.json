@@ -1,10 +1,17 @@
 {
-"headers": [
-  {
-    "source": "/manifest.webmanifest",
-    "headers": [
-      { "key": "content-type", "value": "application/manifest+json" }
-     ]
-   },
- ]
-}
+  "headers": [
+    {
+      "source": "/manifest.webmanifest",
+      "headers": [
+        { "key": "content-type", "value": "application/manifest+json" },
+        { "key": "cache-control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    },
+    {
+        "source": "/manifest.json", 
+        "headers": [
+            { "key": "content-type", "value": "application/manifest+json" }
+        ]
+    }
+  ]
+} 
