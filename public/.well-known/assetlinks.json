@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.study_app_eight_xi.twa",
+        "sha256_cert_fingerprints": ["B8:D7:06:7E:B0:DE:A1:38:31:E0:C1:A1:ED:3A:CB:AF:51:0B:C9:15:7C:35:41:BA:2D:49:F7:49:D9:F5:E8:B4"]
+      }
+    }]
