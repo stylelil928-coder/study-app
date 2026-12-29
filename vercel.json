@@ -1,0 +1,10 @@
+{
+"headers": [
+  {
+    "source": "/manifest.webmanifest",
+    "headers": [
+      { "key": "content-type", "value": "application/manifest+json" }
+     ]
+   },
+ ]
+}

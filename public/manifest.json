@@ -1,4 +1,4 @@
-﻿import trype { metadataRoute } from 'next' 
+﻿import type { metadataRoute } from 'next' 
 export default function manifest(): metadataRoute.Manifest {
     return {
         name: "Studyhub",

@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Study App",
-  description: "A focused workspace for studying s . . .",
-  manifest: "/manifest.json",
+  description: "A focused workspace for studying",
+  manifest: "/manifest.webmanifest",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
