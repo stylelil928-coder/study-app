@@ -12,6 +12,7 @@ import {
   Search,
   Settings,
   X,
+  Sparkles
 } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -23,6 +24,7 @@ const links = [
   { href: "/flashcards", label: "Flashcards", Icon: Library },
   { href: "/tasks", label: "Task tracker", Icon: ClipboardCheck },
   { href: "/planner", label: "Study planner", Icon: CalendarDays },
+  { href: "/ai", label: "AI Tutor", Icon: Sparkles },
 ];
 
 export function Dialog({
