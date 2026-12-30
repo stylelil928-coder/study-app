@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import StudyAI from "@/components/studyAI";
+import StudyAI from "@/components/StudyAI"; 
 
 export default function AIPage() {
   const [userName, setUserName] = useState("Friend");
