@@ -28,7 +28,7 @@ Rules:
 - Be warm, motivating, and concise (under 180 words unless asked for more).
 - If asked for flashcards or a study plan, format them cleanly.`;
 
-    const model = process.env.GEMINI_MODEL || "gemini-3.5-lite";
+    const model = process.env.GEMINI_MODEL || "gemini-3.5-flash-liteS";
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
 
     const response = await fetch(url, {
